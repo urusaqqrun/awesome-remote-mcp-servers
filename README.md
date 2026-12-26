@@ -3176,6 +3176,15 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [HeyYumi](https://heyyumi.ai) `https://mcp.heyyumi.ai/mcp`
   [![HeyYumi MCP connector](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi/badges/score.svg)](https://glama.ai/mcp/connectors/ai.heyyumi/heyyumi)
   🔐 - Search verified Korean restaurants and bars by filters, then request a table booking in chat.
+- [Hong Kong Food](https://cubelv.com/en/mcp/hong-kong-food/) `https://app-api.cubelv.com/mcp/hong-kong-food`
+  [![Hong Kong Food MCP connector](https://glama.ai/mcp/connectors/com.cubelv/hong-kong-food/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/hong-kong-food)
+  🔓 - Restaurants, cafes and souvenirs in Hong Kong, ordered by how many published lists include them.
+- [Japan Food](https://cubelv.com/en/mcp/japan-food/) `https://app-api.cubelv.com/mcp/japan-food`
+  [![Japan Food MCP connector](https://glama.ai/mcp/connectors/com.cubelv/japan-food/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/japan-food)
+  🔓 - Restaurants, cafes and souvenirs in Tokyo, Osaka, Kyoto, Okinawa and Fukuoka, with guides.
+- [Korea Food](https://cubelv.com/en/mcp/korea-food/) `https://app-api.cubelv.com/mcp/korea-food`
+  [![Korea Food MCP connector](https://glama.ai/mcp/connectors/com.cubelv/korea-food/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/korea-food)
+  🔓 - Restaurants, cafes and souvenirs in Seoul, Busan and Jeju, with awards, hours and guides.
 - [Loafy](https://loafy.ai/claude) `https://loafy.ai/mcp`
   [![Loafy MCP connector](https://glama.ai/mcp/connectors/ai.loafy/loafy/badges/score.svg)](https://glama.ai/mcp/connectors/ai.loafy/loafy)
   🔓 - Sourdough dough calculators, a bake planner, the open book The Sourdough Framework and a personal bake journal.
@@ -5342,6 +5351,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [CrawlerData](https://crawlerdata.com) `https://api.crawlerdata.com/mcp`
   [![CrawlerData MCP connector](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp/badges/score.svg)](https://glama.ai/mcp/connectors/com.crawlerdata/google-shopping-serp)
   🔐 - Google Search results with AI Overviews and their cited sources, plus News, Images, Local and Shopping data.
+- [CubeLV Newsletters](https://cubelv.com/en/mcp/cubelv-newsletters/) `https://app-api.cubelv.com/mcp/cubelv-newsletters`
+  [![CubeLV Newsletters MCP connector](https://glama.ai/mcp/connectors/com.cubelv/cubelv-newsletters/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/cubelv-newsletters)
+  🔓 - Search and read CubeLV's newsletters: food, travel, apps, housing, jobs, business and markets.
 - [CuratorSearch](https://curatorsearch.com/developers) `https://curatorsearch.com/mcp`
   [![CuratorSearch MCP connector](https://glama.ai/mcp/connectors/com.curatorsearch/jobs/badges/score.svg)](https://glama.ai/mcp/connectors/com.curatorsearch/jobs)
   🔓 - Search live museum and curatorial jobs, one institution's openings, and the sector's pay-transparency rate.
@@ -6761,6 +6773,9 @@ Entries with a [Glama connector](https://glama.ai/mcp/connectors) badge have bee
 - [specgit](https://specgit.com/mcp) `https://specgit.com/api/agent`
   [![specgit MCP connector](https://glama.ai/mcp/connectors/com.specgit/docs-agent/badges/score.svg)](https://glama.ai/mcp/connectors/com.specgit/docs-agent)
   🔐 - Collaborate live on GitHub Markdown docs, Canvas boards, and Bases: edit, suggest, comment, and publish.
+- [Taiwan App Picks](https://cubelv.com/en/mcp/taiwan-app-picks/) `https://app-api.cubelv.com/mcp/taiwan-app-picks`
+  [![Taiwan App Picks MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-app-picks/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-app-picks)
+  🔓 - Apps compared for people in Taiwan: price, pros and cons, App Store rating and guides by need.
 - [Taiwan Holidays and Almanac](https://cubelv.com/en/mcp/taiwan-holidays/) `https://app-api.cubelv.com/mcp/taiwan-holidays`
   [![Taiwan Holidays and Almanac MCP connector](https://glama.ai/mcp/connectors/com.cubelv/taiwan-holidays/badges/score.svg)](https://glama.ai/mcp/connectors/com.cubelv/taiwan-holidays)
   🔓 - Taiwan holidays, long weekends, lunar dates, good days to move or marry, and lunar date reminders.
